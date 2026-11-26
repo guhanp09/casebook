@@ -4,7 +4,7 @@ A version-aware investigation workbench for software support. It connects tagged
 
 **1,365 indexed source chunks and 78 authored evaluation questions.** The saved examples show how version filters, evidence checks and an abstention decision change the response.
 
-[Review three saved investigations](docs/walkthrough.md) · [Read the evaluation and limitations](reports/analysis.md) · [Run it locally](#run-locally)
+[Test the evidence gate](https://guhanp09.github.io/reading-assessment-asr/projects/casebook/) · [Review three saved investigations](docs/walkthrough.md) · [Read the evaluation and limitations](reports/analysis.md) · [Run it locally](#run-locally)
 
 ![Application preview](docs/preview.png)
 

@@ -2,6 +2,10 @@
 
 A version-aware investigation workbench for software support. It connects tagged HTTPX documentation and public issue histories to source-linked troubleshooting evidence, with explicit handling of missing information.
 
+**1,365 indexed source chunks and 78 authored evaluation questions.** The saved examples show how version filters, evidence checks and an abstention decision change the response.
+
+[Review three saved investigations](docs/walkthrough.md) · [Read the evaluation and limitations](reports/analysis.md) · [Run it locally](#run-locally)
+
 ![Application preview](docs/preview.png)
 
 [View a cited investigation](docs/investigation.png)
